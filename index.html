@@ -6,13 +6,564 @@
   <title>Tailwind Starter</title>
   <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css">
   <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
 </head>
-<body class="min-h-screen flex items-center justify-center bg-base-200">
-  <div class="card bg-base-100 shadow-md w-80">
-    <div class="card-body">
-      <h1 class="card-title text-2xl">Hello Tailwind</h1>
-      <button class="btn btn-primary">Start</button>
+<body>
+
+<header class="sticky top-0 z-40 border-b border-slate-100 bg-white">
+  <div class="mx-auto flex max-w-6xl items-center justify-between px-4 py-3.5 sm:px-6 lg:px-8">
+    <a href="#" class="flex items-center gap-2 text-slate-900">
+      <span class="flex h-7 w-7 items-center justify-center rounded-md bg-[#4F39F6] text-xs text-white">
+        <i class="fa-solid fa-graduation-cap"></i>
+      </span>
+      <span class="text-sm font-bold tracking-tight">SkillUp Academy</span>
+    </a>
+
+    <nav class="hidden items-center gap-7 text-xs font-medium text-slate-600 md:flex">
+      <a href="#" class="font-semibold text-slate-900 hover:text-[#4F39F6]">Home</a>
+      <a href="#courses" class="hover:text-slate-900">Courses</a>
+      <a href="#instructors" class="hover:text-slate-900">Instructors</a>
+      <a href="#why-us" class="hover:text-slate-900">About</a>
+      <a href="#footer" class="hover:text-slate-900">Contact</a>
+    </nav>
+
+    <a
+      href="#courses"
+      class="rounded-md bg-[#4F39F6] px-3.5 py-2 text-xs font-semibold text-white hover:bg-[#432DD7]"
+    >
+      Explore Courses
+    </a>
+  </div>
+</header>
+
+<section class="bg-white pt-10 pb-14 sm:pt-12 sm:pb-16">
+  <div class="mx-auto grid max-w-6xl items-center gap-8 px-4 sm:px-6 lg:grid-cols-12 lg:gap-10 lg:px-8">
+    <div class="lg:col-span-6">
+      <div class="mb-3.5 inline-flex items-center gap-1.5 rounded-full bg-[#EEF1FF] px-3 py-1 text-[11px] font-medium text-[#4F39F6]">
+        <i class="fa-solid fa-wand-magic-sparkles text-[10px]"></i>
+        <span>Trusted by 700+ students</span>
+      </div>
+
+      <h1 class="text-3xl font-extrabold leading-tight tracking-tight text-slate-900 sm:text-[40px]">
+        Learn Skills That Move Your Career Forward
+      </h1>
+
+      <p class="mt-3.5 max-w-md text-xs leading-relaxed text-slate-500 sm:text-sm">
+        Practical technology and business courses delivered by experienced instructors and designed around real-world projects.
+      </p>
+
+      <div class="mt-6 flex flex-wrap items-center gap-2.5">
+        <a
+          href="#courses"
+          class="inline-flex items-center gap-1.5 rounded-md bg-[#4F39F6] px-4 py-2.5 text-xs font-semibold text-white hover:bg-[#432DD7]"
+        >
+          <span>Explore Courses</span>
+          <i class="fa-solid fa-arrow-right text-[10px]"></i>
+        </a>
+        <a
+          href="#instructors"
+          class="inline-flex items-center justify-center rounded-md border border-slate-200 bg-white px-4 py-2.5 text-xs font-semibold text-slate-700 hover:bg-slate-50"
+        >
+          Meet Our Instructors
+        </a>
+      </div>
+
+      <div class="mt-8 grid max-w-xs grid-cols-3 gap-5">
+        <div>
+          <p class="text-lg font-extrabold text-slate-900">20+</p>
+          <p class="mt-0.5 text-[11px] text-slate-400">Practical Courses</p>
+        </div>
+        <div>
+          <p class="text-lg font-extrabold text-slate-900">10+</p>
+          <p class="mt-0.5 text-[11px] text-slate-400">Expert Instructors</p>
+        </div>
+        <div>
+          <p class="text-lg font-extrabold text-slate-900">700+</p>
+          <p class="mt-0.5 text-[11px] text-slate-400">Students Enrolled</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="relative lg:col-span-6">
+      <div class="overflow-hidden rounded-2xl bg-slate-100">
+        <img
+          src="./Image (Students collaborating around a laptop).png"
+          alt="Students collaborating around a laptop"
+          class="h-64 w-full object-cover sm:h-72"
+        />
+      </div>
+
+      <div class="mt-3 flex items-center gap-2.5 rounded-xl border border-slate-100 bg-white px-3.5 py-2.5 shadow-md sm:absolute sm:-bottom-4 sm:left-4 sm:mt-0">
+        <span class="flex h-7 w-7 items-center justify-center rounded-lg bg-emerald-50 text-xs text-emerald-600">
+          <i class="fa-solid fa-circle-check"></i>
+        </span>
+        <div>
+          <p class="text-xs font-bold text-slate-900">Project-Based Learning</p>
+          <p class="text-[10px] text-slate-400">Hands-on portfolio assignments</p>
+        </div>
+      </div>
     </div>
   </div>
+</section>
+
+<section class="bg-[#F8F9FC] py-6">
+  <div class="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
+    <p class="mb-3 text-center text-[10px] font-semibold uppercase tracking-widest text-slate-400">
+      Browse by Category
+    </p>
+    <div class="flex flex-wrap items-center justify-center gap-2">
+      <a href="#courses" class="inline-flex items-center gap-1.5 rounded-full border border-slate-200 bg-white px-3 py-1 text-xs font-medium text-slate-700 hover:border-indigo-300 hover:text-[#4F39F6]">
+        <i class="fa-solid fa-code text-[10px] text-[#4F39F6]"></i>
+        <span>Frontend</span>
+      </a>
+      <a href="#courses" class="inline-flex items-center gap-1.5 rounded-full border border-slate-200 bg-white px-3 py-1 text-xs font-medium text-slate-700 hover:border-indigo-300 hover:text-[#4F39F6]">
+        <i class="fa-brands fa-wordpress text-xs text-sky-500"></i>
+        <span>WordPress</span>
+      </a>
+      <a href="#courses" class="inline-flex items-center gap-1.5 rounded-full border border-slate-200 bg-white px-3 py-1 text-xs font-medium text-slate-700 hover:border-indigo-300 hover:text-[#4F39F6]">
+        <i class="fa-solid fa-star text-[10px] text-amber-500"></i>
+        <span>Leadership</span>
+      </a>
+      <a href="#courses" class="inline-flex items-center gap-1.5 rounded-full border border-slate-200 bg-white px-3 py-1 text-xs font-medium text-slate-700 hover:border-indigo-300 hover:text-[#4F39F6]">
+        <i class="fa-solid fa-arrow-trend-up text-[10px] text-emerald-500"></i>
+        <span>Entrepreneurship</span>
+      </a>
+      <a href="#courses" class="inline-flex items-center gap-1.5 rounded-full border border-slate-200 bg-white px-3 py-1 text-xs font-medium text-slate-700 hover:border-indigo-300 hover:text-[#4F39F6]">
+        <i class="fa-solid fa-terminal text-[10px] text-indigo-500"></i>
+        <span>Backend</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<section id="courses" class="bg-white py-12 sm:py-14">
+  <div class="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
+    <div class="flex flex-col justify-between gap-2 sm:flex-row sm:items-end">
+      <div>
+        <h2 class="text-xl font-bold tracking-tight text-slate-900">Featured Courses</h2>
+        <p class="mt-0.5 text-xs text-slate-400">
+          Explore practical courses designed to help you build real skills.
+        </p>
+      </div>
+      <a href="#courses" class="inline-flex items-center gap-1 text-xs font-semibold text-[#4F39F6] hover:text-[#432DD7]">
+        <span>View All Courses</span>
+        <i class="fa-solid fa-arrow-right text-[10px]"></i>
+      </a>
+    </div>
+
+    <div class="mt-6 grid gap-5 md:grid-cols-3">
+      <div class="flex flex-col justify-between overflow-hidden rounded-xl border border-slate-200 bg-white">
+        <div>
+          <img
+            src="./b6d713d73322c837822b7eaa333e402ed50f4bb5.jpg"
+            alt="WordPress Website Development"
+            class="h-36 w-full object-cover"
+          />
+          <div class="p-4">
+            <div class="mb-2 flex items-center gap-1.5">
+              <span class="rounded bg-[#EEF1FF] px-2 py-0.5 text-[10px] font-semibold text-[#4F39F6]">
+                WordPress
+              </span>
+              <span class="rounded bg-emerald-50 px-2 py-0.5 text-[10px] font-semibold text-emerald-600">
+                Beginner
+              </span>
+            </div>
+
+            <h3 class="text-sm font-bold text-slate-900">WordPress Website Development</h3>
+            <p class="mt-1 text-xs leading-relaxed text-slate-500">
+              Build complete, professional WordPress websites from scratch. Learn installation, theme customization, and plugins.
+            </p>
+
+            <div class="mt-3 flex items-center gap-3 text-[11px] text-slate-400">
+              <span><i class="fa-regular fa-clock mr-1"></i>24 Hours</span>
+              <span>•</span>
+              <span><i class="fa-regular fa-file-lines mr-1"></i>8 sessions</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="flex items-center justify-between border-t border-slate-100 px-4 py-2.5">
+          <div class="flex items-center gap-2">
+            <img
+              src="./380bad4beb6e9dafe89e5a2e10a41cf50160de57.jpg"
+              alt="Ahmed Mohamed"
+              class="h-5 w-5 rounded-full object-cover"
+            />
+            <span class="text-[11px] font-medium text-slate-600">Ahmed Mohamed</span>
+          </div>
+          <div class="flex items-center gap-2">
+            <span class="text-xs font-bold text-slate-900">$120</span>
+            <a href="#" class="rounded bg-[#4F39F6] px-2.5 py-1 text-[11px] font-semibold text-white hover:bg-[#432DD7]">
+              View Course
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="flex flex-col justify-between overflow-hidden rounded-xl border border-slate-200 bg-white">
+        <div>
+          <img
+            src="./ea892d94fa99af3b4a9b61b70112045b052cf708.jpg"
+            alt="Dynamic Websites with ACF"
+            class="h-36 w-full object-cover"
+          />
+          <div class="p-4">
+            <div class="mb-2 flex items-center gap-1.5">
+              <span class="rounded bg-[#EEF1FF] px-2 py-0.5 text-[10px] font-semibold text-[#4F39F6]">
+                WordPress
+              </span>
+              <span class="rounded bg-amber-50 px-2 py-0.5 text-[10px] font-semibold text-amber-600">
+                Intermediate
+              </span>
+            </div>
+
+            <h3 class="text-sm font-bold text-slate-900">Dynamic Websites with ACF</h3>
+            <p class="mt-1 text-xs leading-relaxed text-slate-500">
+              Master Advanced Custom Fields to create flexible, data-driven WordPress sites tailored for real clients.
+            </p>
+
+            <div class="mt-3 flex items-center gap-3 text-[11px] text-slate-400">
+              <span><i class="fa-regular fa-clock mr-1"></i>18 Hours</span>
+              <span>•</span>
+              <span><i class="fa-regular fa-file-lines mr-1"></i>6 sessions</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="flex items-center justify-between border-t border-slate-100 px-4 py-2.5">
+          <div class="flex items-center gap-2">
+            <img
+              src="./380bad4beb6e9dafe89e5a2e10a41cf50160de57.jpg"
+              alt="Ahmed Mohamed"
+              class="h-5 w-5 rounded-full object-cover"
+            />
+            <span class="text-[11px] font-medium text-slate-600">Ahmed Mohamed</span>
+          </div>
+          <div class="flex items-center gap-2">
+            <span class="text-xs font-bold text-slate-900">$100</span>
+            <a href="#" class="rounded bg-[#4F39F6] px-2.5 py-1 text-[11px] font-semibold text-white hover:bg-[#432DD7]">
+              View Course
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="flex flex-col justify-between overflow-hidden rounded-xl border border-slate-200 bg-white">
+        <div>
+          <img
+            src="./8432e05d7483a2b4150b4feead944474a6f10c7e.jpg"
+            alt="Frontend Development Fundamentals"
+            class="h-36 w-full object-cover"
+          />
+          <div class="p-4">
+            <div class="mb-2 flex items-center gap-1.5">
+              <span class="rounded bg-[#EEF1FF] px-2 py-0.5 text-[10px] font-semibold text-[#4F39F6]">
+                Frontend
+              </span>
+              <span class="rounded bg-emerald-50 px-2 py-0.5 text-[10px] font-semibold text-emerald-600">
+                Beginner
+              </span>
+            </div>
+
+            <h3 class="text-sm font-bold text-slate-900">Frontend Development Fundamentals</h3>
+            <p class="mt-1 text-xs leading-relaxed text-slate-500">
+              Start your web development journey with HTML, CSS, and JavaScript. Build responsive layouts from scratch.
+            </p>
+
+            <div class="mt-3 flex items-center gap-3 text-[11px] text-slate-400">
+              <span><i class="fa-regular fa-clock mr-1"></i>30 Hours</span>
+              <span>•</span>
+              <span><i class="fa-regular fa-file-lines mr-1"></i>10 sessions</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="flex items-center justify-between border-t border-slate-100 px-4 py-2.5">
+          <div class="flex items-center gap-2">
+            <img
+              src="./5afbf4adf6f97b59b3484f6073a416ed8c6892e6.jpg"
+              alt="Sara Ali"
+              class="h-5 w-5 rounded-full object-cover"
+            />
+            <span class="text-[11px] font-medium text-slate-600">Sara Ali</span>
+          </div>
+          <div class="flex items-center gap-2">
+            <span class="text-xs font-bold text-slate-900">$140</span>
+            <a href="#" class="rounded bg-[#4F39F6] px-2.5 py-1 text-[11px] font-semibold text-white hover:bg-[#432DD7]">
+              View Course
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="why-us" class="bg-[#F8F9FC] py-12 sm:py-14">
+  <div class="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
+    <div class="mx-auto max-w-md text-center">
+      <h2 class="text-xl font-bold tracking-tight text-slate-900">Why Learn With Us</h2>
+      <p class="mt-1 text-xs text-slate-400">
+        Everything we build is designed around one goal — helping you get results you can use.
+      </p>
+    </div>
+
+    <div class="mt-7 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+      <div class="rounded-xl border border-slate-200 bg-white px-4 py-5 text-center">
+        <div class="mx-auto flex h-8 w-8 items-center justify-center rounded-lg bg-[#EEF1FF] text-xs text-[#4F39F6]">
+          <i class="fa-solid fa-code"></i>
+        </div>
+        <h3 class="mt-3 text-xs font-bold text-slate-900">Practical Projects</h3>
+        <p class="mt-1 text-[11px] leading-relaxed text-slate-400">
+          Every course includes real-world projects you can add directly to your portfolio.
+        </p>
+      </div>
+
+      <div class="rounded-xl border border-slate-200 bg-white px-4 py-5 text-center">
+        <div class="mx-auto flex h-8 w-8 items-center justify-center rounded-lg bg-[#EEF1FF] text-xs text-[#4F39F6]">
+          <i class="fa-solid fa-user-tie"></i>
+        </div>
+        <h3 class="mt-3 text-xs font-bold text-slate-900">Expert Instructors</h3>
+        <p class="mt-1 text-[11px] leading-relaxed text-slate-400">
+          Learn from practitioners with years of industry and teaching experience.
+        </p>
+      </div>
+
+      <div class="rounded-xl border border-slate-200 bg-white px-4 py-5 text-center">
+        <div class="mx-auto flex h-8 w-8 items-center justify-center rounded-lg bg-[#EEF1FF] text-xs text-[#4F39F6]">
+          <i class="fa-solid fa-arrow-trend-up"></i>
+        </div>
+        <h3 class="mt-3 text-xs font-bold text-slate-900">Career-Focused Content</h3>
+        <p class="mt-1 text-[11px] leading-relaxed text-slate-400">
+          Curriculum designed around the skills that employers and clients actually need.
+        </p>
+      </div>
+
+      <div class="rounded-xl border border-slate-200 bg-white px-4 py-5 text-center">
+        <div class="mx-auto flex h-8 w-8 items-center justify-center rounded-lg bg-[#EEF1FF] text-xs text-[#4F39F6]">
+          <i class="fa-regular fa-clock"></i>
+        </div>
+        <h3 class="mt-3 text-xs font-bold text-slate-900">Flexible Learning</h3>
+        <p class="mt-1 text-[11px] leading-relaxed text-slate-400">
+          Study at your own pace with structured lessons and clear learning milestones.
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="instructors" class="bg-white py-12 sm:py-14">
+  <div class="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
+    <div class="flex items-center justify-between gap-4">
+      <h2 class="text-xl font-bold tracking-tight text-slate-900">
+        Learn From Experienced Instructors
+      </h2>
+      <a href="#instructors" class="inline-flex items-center gap-1 text-xs font-semibold text-[#4F39F6] hover:text-[#432DD7]">
+        <span>All Instructors</span>
+        <i class="fa-solid fa-arrow-right text-[10px]"></i>
+      </a>
+    </div>
+
+    <div class="mt-6 grid gap-5 md:grid-cols-3">
+      <div class="flex flex-col justify-between overflow-hidden rounded-xl border border-slate-200 bg-white">
+        <div>
+          <div class="bg-[#EEF1FF] px-4 pt-5 pb-4 text-center">
+            <img
+              src="./380bad4beb6e9dafe89e5a2e10a41cf50160de57.jpg"
+              alt="Ahmed Mohamed"
+              class="mx-auto h-12 w-12 rounded-full object-cover ring-2 ring-white"
+            />
+            <h3 class="mt-2 text-xs font-bold text-slate-900">Ahmed Mohamed</h3>
+            <p class="text-[11px] font-medium text-[#4F39F6]">WordPress Developer &amp; Instructor</p>
+          </div>
+
+          <div class="px-4 pt-3.5 pb-2 text-center">
+            <p class="text-xs leading-relaxed text-slate-500">
+              Ahmed is a WordPress developer and instructor with seven years of experience building dynamic websites and teaching practical web skills.
+            </p>
+
+            <div class="mt-3 flex flex-wrap justify-center gap-1">
+              <span class="rounded bg-slate-100 px-2 py-0.5 text-[10px] font-medium text-slate-600">WordPress</span>
+              <span class="rounded bg-slate-100 px-2 py-0.5 text-[10px] font-medium text-slate-600">Elementor</span>
+              <span class="rounded bg-slate-100 px-2 py-0.5 text-[10px] font-medium text-slate-600">ACF</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="px-4 pt-2 pb-4">
+          <div class="mb-2.5 flex items-center justify-between border-t border-slate-100 pt-2.5 text-[11px] text-slate-400">
+            <span><i class="fa-regular fa-file-lines mr-1"></i>3 courses</span>
+            <span><i class="fa-solid fa-award mr-1"></i>7 yrs exp.</span>
+          </div>
+          <a href="#" class="block w-full rounded-md border border-slate-200 bg-white py-1.5 text-center text-xs font-semibold text-slate-700 hover:bg-slate-50">
+            View Profile
+          </a>
+        </div>
+      </div>
+
+      <div class="flex flex-col justify-between overflow-hidden rounded-xl border border-slate-200 bg-white">
+        <div>
+          <div class="bg-[#EEF1FF] px-4 pt-5 pb-4 text-center">
+            <img
+              src="./5afbf4adf6f97b59b3484f6073a416ed8c6892e6.jpg"
+              alt="Sara Ali"
+              class="mx-auto h-12 w-12 rounded-full object-cover ring-2 ring-white"
+            />
+            <h3 class="mt-2 text-xs font-bold text-slate-900">Sara Ali</h3>
+            <p class="text-[11px] font-medium text-[#4F39F6]">Senior Frontend Developer</p>
+          </div>
+
+          <div class="px-4 pt-3.5 pb-2 text-center">
+            <p class="text-xs leading-relaxed text-slate-500">
+              Sara is a senior frontend developer with six years of experience in modern web technologies. She specializes in building clean interfaces.
+            </p>
+
+            <div class="mt-3 flex flex-wrap justify-center gap-1">
+              <span class="rounded bg-slate-100 px-2 py-0.5 text-[10px] font-medium text-slate-600">HTML</span>
+              <span class="rounded bg-slate-100 px-2 py-0.5 text-[10px] font-medium text-slate-600">CSS</span>
+              <span class="rounded bg-slate-100 px-2 py-0.5 text-[10px] font-medium text-slate-600">JavaScript</span>
+              <span class="rounded bg-slate-100 px-2 py-0.5 text-[10px] font-medium text-slate-600">React</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="px-4 pt-2 pb-4">
+          <div class="mb-2.5 flex items-center justify-between border-t border-slate-100 pt-2.5 text-[11px] text-slate-400">
+            <span><i class="fa-regular fa-file-lines mr-1"></i>2 courses</span>
+            <span><i class="fa-solid fa-award mr-1"></i>6 yrs exp.</span>
+          </div>
+          <a href="#" class="block w-full rounded-md border border-slate-200 bg-white py-1.5 text-center text-xs font-semibold text-slate-700 hover:bg-slate-50">
+            View Profile
+          </a>
+        </div>
+      </div>
+
+      <div class="flex flex-col justify-between overflow-hidden rounded-xl border border-slate-200 bg-white">
+        <div>
+          <div class="bg-[#EEF1FF] px-4 pt-5 pb-4 text-center">
+            <img
+              src="./253d5cfdca6022071d5acfaa9d86507a2ec10b41.jpg"
+              alt="Omar Hassan"
+              class="mx-auto h-12 w-12 rounded-full object-cover ring-2 ring-white"
+            />
+            <h3 class="mt-2 text-xs font-bold text-slate-900">Omar Hassan</h3>
+            <p class="text-[11px] font-medium text-[#4F39F6]">Business &amp; Leadership Trainer</p>
+          </div>
+
+          <div class="px-4 pt-3.5 pb-2 text-center">
+            <p class="text-xs leading-relaxed text-slate-500">
+              Omar is a certified business and leadership trainer with nine years of experience working with teams and organizations across the region.
+            </p>
+
+            <div class="mt-3 flex flex-wrap justify-center gap-1">
+              <span class="rounded bg-slate-100 px-2 py-0.5 text-[10px] font-medium text-slate-600">Leadership</span>
+              <span class="rounded bg-slate-100 px-2 py-0.5 text-[10px] font-medium text-slate-600">Communication</span>
+              <span class="rounded bg-slate-100 px-2 py-0.5 text-[10px] font-medium text-slate-600">Entrepreneurship</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="px-4 pt-2 pb-4">
+          <div class="mb-2.5 flex items-center justify-between border-t border-slate-100 pt-2.5 text-[11px] text-slate-400">
+            <span><i class="fa-regular fa-file-lines mr-1"></i>2 courses</span>
+            <span><i class="fa-solid fa-award mr-1"></i>9 yrs exp.</span>
+          </div>
+          <a href="#" class="block w-full rounded-md border border-slate-200 bg-white py-1.5 text-center text-xs font-semibold text-slate-700 hover:bg-slate-50">
+            View Profile
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="bg-[#4F39F6] py-11 text-center text-white">
+  <div class="mx-auto max-w-xl px-4 sm:px-6 lg:px-8">
+    <h2 class="text-xl font-bold tracking-tight">Ready to Start Learning?</h2>
+    <p class="mt-1.5 text-xs text-indigo-100">
+      Explore our available courses and choose the learning path that fits your goals.
+    </p>
+    <div class="mt-4">
+      <a
+        href="#courses"
+        class="inline-flex items-center gap-1.5 rounded-md bg-white px-4 py-2 text-xs font-semibold text-[#4F39F6] hover:bg-indigo-50"
+      >
+        <span>Browse All Courses</span>
+        <i class="fa-solid fa-arrow-right text-[10px]"></i>
+      </a>
+    </div>
+  </div>
+</section>
+
+<footer id="footer" class="bg-[#0B0F19] pt-10 pb-6 text-slate-400">
+  <div class="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
+    <div class="grid gap-8 border-b border-slate-800 pb-8 sm:grid-cols-2 lg:grid-cols-12">
+      <div class="lg:col-span-5">
+        <a href="#" class="flex items-center gap-2 text-white">
+          <span class="flex h-6 w-6 items-center justify-center rounded-md bg-[#4F39F6] text-xs text-white">
+            <i class="fa-solid fa-graduation-cap"></i>
+          </span>
+          <span class="text-sm font-bold">SkillUp Academy</span>
+        </a>
+        <p class="mt-2.5 max-w-xs text-xs leading-relaxed text-slate-400">
+          Practical technology and business courses built around real-world projects, delivered by experienced instructors.
+        </p>
+        <div class="mt-3.5 flex items-center gap-2">
+          <a href="#" class="flex h-6 w-6 items-center justify-center rounded-full bg-slate-800 text-[10px] text-slate-300 hover:bg-[#4F39F6] hover:text-white">
+            <i class="fa-brands fa-x-twitter"></i>
+          </a>
+          <a href="#" class="flex h-6 w-6 items-center justify-center rounded-full bg-slate-800 text-[10px] text-slate-300 hover:bg-[#4F39F6] hover:text-white">
+            <i class="fa-brands fa-facebook-f"></i>
+          </a>
+          <a href="#" class="flex h-6 w-6 items-center justify-center rounded-full bg-slate-800 text-[10px] text-slate-300 hover:bg-[#4F39F6] hover:text-white">
+            <i class="fa-brands fa-instagram"></i>
+          </a>
+          <a href="#" class="flex h-6 w-6 items-center justify-center rounded-full bg-slate-800 text-[10px] text-slate-300 hover:bg-[#4F39F6] hover:text-white">
+            <i class="fa-brands fa-youtube"></i>
+          </a>
+        </div>
+      </div>
+
+      <div class="lg:col-span-2">
+        <h3 class="text-[10px] font-semibold uppercase tracking-wider text-slate-300">Quick Links</h3>
+        <ul class="mt-3 space-y-2 text-xs text-slate-400">
+          <li><a href="#" class="hover:text-white">Home</a></li>
+          <li><a href="#courses" class="hover:text-white">Courses</a></li>
+          <li><a href="#instructors" class="hover:text-white">Instructors</a></li>
+          <li><a href="#why-us" class="hover:text-white">About Us</a></li>
+          <li><a href="#footer" class="hover:text-white">Contact</a></li>
+        </ul>
+      </div>
+
+      <div class="lg:col-span-2">
+        <h3 class="text-[10px] font-semibold uppercase tracking-wider text-slate-300">Categories</h3>
+        <ul class="mt-3 space-y-2 text-xs text-slate-400">
+          <li><a href="#courses" class="hover:text-white">Frontend</a></li>
+          <li><a href="#courses" class="hover:text-white">WordPress</a></li>
+          <li><a href="#courses" class="hover:text-white">Backend</a></li>
+          <li><a href="#courses" class="hover:text-white">Leadership</a></li>
+          <li><a href="#courses" class="hover:text-white">Entrepreneurship</a></li>
+        </ul>
+      </div>
+
+      <div class="lg:col-span-3">
+        <h3 class="text-[10px] font-semibold uppercase tracking-wider text-slate-300">Contact</h3>
+        <ul class="mt-3 space-y-2 text-xs text-slate-400">
+          <li><i class="fa-regular fa-envelope mr-1.5"></i>info@skillupacademy.com</li>
+          <li>Available Sun – Thu, 9am – 5pm</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="mt-4 flex flex-col items-center justify-between gap-2 text-[11px] text-slate-500 sm:flex-row">
+      <p>© 2026 SkillUp Academy. All rights reserved.</p>
+      <div class="flex items-center gap-4">
+        <a href="#" class="hover:text-slate-300">Privacy Policy</a>
+        <a href="#" class="hover:text-slate-300">Terms of Use</a>
+      </div>
+    </div>
+  </div>
+</footer>
+      
 </body>
 </html>
